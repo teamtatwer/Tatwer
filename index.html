@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة تطوير | تواصل</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Tahoma,Arial,sans-serif}
+body{background:#0a0a0a;color:#fff}
+
+/* اللوجو */
+.hero{
+  height:300px;
+  background:url("logo.png") center/cover no-repeat;
+  position:relative;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:140px;
+  background:linear-gradient(to bottom,rgba(0,0,0,0),#0a0a0a);
+}
+
+.container{max-width:420px;margin:-60px auto 0;padding:20px 16px 50px}
+
+/* العنوان */
+.header{text-align:center;margin-bottom:40px}
+.header h1{font-size:22px}
+.header p{font-size:13px;opacity:.7;margin-top:6px}
+
+/* العناوين */
+.section{
+  margin:40px 0 20px;
+  font-size:16px;
+  color:#1faa59;
+  border-right:3px solid #1faa59;
+  padding-right:10px;
+}
+
+/* فاصل */
+.divider{
+  height:2px;
+  margin:40px 0;
+  background:linear-gradient(to left,transparent,rgba(31,170,89,.45),transparent);
+}
+
+/* الكروت */
+.card{
+  background:linear-gradient(180deg,#191919,#0f0f0f);
+  padding:18px;
+  border-radius:20px;
+  margin-bottom:24px;
+  box-shadow:0 10px 26px rgba(0,0,0,.6);
+}
+.card h3{font-size:16px;margin-bottom:4px}
+.card span{font-size:13px;opacity:.7}
+
+/* الشكاوي */
+.card-complaint{
+  background:linear-gradient(180deg,#2a1212,#140909);
+  border:1px solid rgba(255,80,80,.7);
+}
+.card-complaint h3{color:#ffb4b4}
+.card-complaint span{color:#ff6b6b;font-weight:bold}
+
+/* تيم ليدر */
+.card-leader{
+  background:linear-gradient(180deg,#132a1f,#0e1713);
+  border:1px solid rgba(31,170,89,.6);
+}
+
+/* الأزرار */
+.actions{
+  display:flex;
+  gap:12px;
+  margin-top:18px;
+  align-items:center;
+}
+
+/* زر اتصال */
+.call-btn{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:#2563eb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-decoration:none;
+  font-size:18px;
+}
+
+/* واتساب */
+.whatsapp{
+  flex:1;
+  background:#1f8a5a;
+  padding:14px;
+  border-radius:18px;
+  text-decoration:none;
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+}
+
+/* واتساب الشكاوي */
+.whatsapp-red{background:#b91c1c}
+
+/* الموقع */
+.location{
+  background:#111;
+  padding:18px;
+  border-radius:20px;
+}
+.location p{font-size:13px;opacity:.75;line-height:1.7}
+.location a{
+  display:block;
+  margin-top:14px;
+  background:#1faa59;
+  padding:14px;
+  border-radius:16px;
+  text-decoration:none;
+  color:#fff;
+  text-align:center;
+}
+
+/* فوتر */
+.footer{
+  margin-top:40px;
+  text-align:center;
+  font-size:13px;
+  opacity:.6;
+  border-top:1px solid rgba(255,255,255,.08);
+  padding-top:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero"></div>
+
+<div class="container">
+
+<div class="header">
+  <h1>شركة تطوير</h1>
+  <p>تواصل مباشر مع فريق العمل</p>
+</div>
+
+<!-- الشكاوي -->
+<div class="section">الشكاوي</div>
+<div class="card card-complaint">
+  <h3>⚠️ الشكاوي</h3>
+  <span>للشكاوي فقط</span>
+  <div class="actions">
+    <a class="whatsapp whatsapp-red" href="https://wa.me/201120231348">
+      <i class="fa-brands fa-whatsapp"></i> واتساب
+    </a>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- Team Leader -->
+<div class="section">الإدارة</div>
+<div class="card card-leader">
+  <h3>Hanin Ashraf</h3>
+  <span>Team Leader</span>
+  <div class="actions">
+    <a class="whatsapp" href="https://wa.me/201034820743">
+      <i class="fa-brands fa-whatsapp"></i> واتساب
+    </a>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- فريق السيلز -->
+<div class="section">فريق السيلز</div>
+
+<div class="card">
+  <h3>Youssef Hazem</h3>
+  <span>Sales</span>
+  <div class="actions">
+    <a class="call-btn" href="tel:201022563829"><i class="fa-solid fa-phone"></i></a>
+    <a class="whatsapp" href="https://wa.me/201022563829"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Gana Mansour</h3>
+  <span>Sales</span>
+  <div class="actions">
+    <a class="call-btn" href="tel:201022894735"><i class="fa-solid fa-phone"></i></a>
+    <a class="whatsapp" href="https://wa.me/201022894735"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Omar Mukhtar</h3>
+  <span>Sales</span>
+  <div class="actions">
+    <a class="call-btn" href="tel:201034811371"><i class="fa-solid fa-phone"></i></a>
+    <a class="whatsapp" href="https://wa.me/201034811371"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Mahmoud Khaled</h3>
+  <span>Sales</span>
+  <div class="actions">
+    <a class="call-btn" href="tel:201090315229"><i class="fa-solid fa-phone"></i></a>
+    <a class="whatsapp" href="https://wa.me/201090315229"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- الموقع -->
+<div class="section">الموقع</div>
+<div class="location">
+  <p>مدينة بدر – الحي المتميز ٢ – المنطقة السادسة</p>
+  <a href="https://maps.app.goo.gl/i9iCY8H7Ze2Rb3ku5" target="_blank">
+    <i class="fa-solid fa-location-dot"></i> فتح الموقع
+  </a>
+</div>
+
+<div class="footer">
+  © 2026 شركة تطوير
+</div>
+
+</div>
+</body>
+</html>
